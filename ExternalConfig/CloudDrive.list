@@ -93,3 +93,19 @@ DOMAIN-SUFFIX,deepswapper.com
 DOMAIN-SUFFIX,fuckingfast.co
 DOMAIN-SUFFIX,datanodes.to
 DOMAIN-KEYWORD,rapid-dl
+# Google Drive 核心与网页端
+DOMAIN-SUFFIX,drive.google.com
+DOMAIN-SUFFIX,googledrive.com
+
+# Google Drive 文件下载与数据导出 CDN（核心大流量域名）
+DOMAIN,drive.usercontent.google.com
+DOMAIN,drive-data-export.usercontent.google.com
+DOMAIN,drive-data-export-eu.usercontent.google.com
+DOMAIN-SUFFIX,docs.googleusercontent.com
+DOMAIN,drive-thirdparty.googleusercontent.com
+
+# Google Drive 桌面端 / API 接口
+DOMAIN,drivefrontend-pa.googleapis.com
+
+# Google Docs / Sheets / Slides（如不需要在线文档走 CloudDrive 可删掉此行）
+DOMAIN-SUFFIX,docs.google.com
